@@ -1,6 +1,7 @@
 # wedgie-dev
 
 The website (wedgie.dev) and the wedgie firmware. Overview: `README.md`. Read `EXPECTATIONS.md` first.
+**Read `2027.md` too:** how the Dec 27, 2026 attack happened and the rules every project keeps. Repo: `austintgriffith/wedgie-dev` (moved from `clawdbotatg`, Dec 30 2026). This site deploys on push, the known gap in that file ("Vercel auto-deploy stays").
 Push to main = deploy (Vercel). **Ship first, test after** (Austin, 10-27), for the site, firmware and apps alike:
 push, then in the background `node tools/loadprobe.mjs` (site: every page on a phone, a firmware update from a
 background tab) or `node tools/sign.mjs --gate-only` (firmware/apps). A FAIL means it's live: patch it now.
