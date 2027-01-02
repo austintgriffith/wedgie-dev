@@ -458,7 +458,7 @@ n = int(net.chain(8453, "eth_blockNumber"), 16)      # a chain read: eth_call, e
 - Who it is: `import wedgie; wedgie.VERSION` (firmware), `wedgie.uid()` (board ID).
 - Sound: none built in. Free pins for extras: GP0 GP1 GP6 GP7 GP14 GP22 GP26 GP27 GP28.
 - The secure chip (ATECC608 or Trust M): random numbers above. Keys and signing: a Trust M through
-  `import optiga` (trustm.md); an ATECC608 through `atecc.ATECC608` (`firmware/atecc.py` in github.com/clawdbotatg/wedgie-dev). Never lock
+  `import optiga` (trustm.md); an ATECC608 through `atecc.ATECC608` (`firmware/atecc.py` in github.com/austintgriffith/wedgie-dev). Never lock
   a chip or make keys on it unless the person asks; locking is permanent.
   An app whose code imports `optiga`, `trustm` or `atecc`, or uses `I2C`, gets a red cartridge on wedgie.dev,
   listed first (the rest are grey). Firmware 0.3.79+ lets only those open the chip; your own app makes the

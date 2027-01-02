@@ -9,7 +9,7 @@ export const ATOMIC_RED = 0xc0282d;
 /** What the buyer gets to plug in: these are on /atomic and in public/build.md too. */
 export const BOARD = { name: "Waveshare RP2040-Plus", url: "https://www.waveshare.com/rp2040-plus.htm" };
 export const BATTERY = { name: "601120 LiPo", volts: "3.7 V", mah: 100, wh: "0.37 Wh", plug: "MX1.25" };
-export const CASE_FILES = "https://github.com/clawdbotatg/clawd-pico-case/tree/main/stl/atomic-wedgie";
+export const CASE_FILES = "https://github.com/austintgriffith/clawd-pico-case/tree/main/stl/atomic-wedgie";
 
 // A comic burst: n spikes, each a little off (the same every time: no Math.random, the page must not jump on a reload).
 function burst(n: number, r0: number, r1: number, seed: number) {

@@ -18,4 +18,4 @@
 ## Tools
 
 - [wedgie.py](https://wedgie.dev/wedgie.py): one-file CLI for a wedgie on USB
-- [Source](https://github.com/clawdbotatg/wedgie-dev)
+- [Source](https://github.com/austintgriffith/wedgie-dev)

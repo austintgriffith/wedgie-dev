@@ -45,7 +45,7 @@ The wedgie grew out of picowallet (github.com/austintgriffith/picowallet): a sta
 wallet from three Amazon parts, first sending 69 USDS on Ethereum mainnet on 2026-09-05. The
 secure chip lived in the gap between the boards from the first day. The case was designed from
 scratch, measured with calipers and a flatbed scanner, and iterated on a 3D printer
-(github.com/clawdbotatg/clawd-pico-case). The header the wires wedge into is the same 0.1-inch
+(github.com/austintgriffith/clawd-pico-case). The header the wires wedge into is the same 0.1-inch
 "Berg strip" electronics have used since the 1950s; that's why the jumper wires are often called
 DuPont wires (DuPont bought Berg).
 

@@ -1,7 +1,7 @@
 # Plan: 🤖 checked descriptors on the wedgie
 
 Status: built (`wire/review.py`, `safe_review` in Safe Signer; wedgie.dev/clear/review). Written 2026-10-24 as a plan. The review and signing live in
-[clawdbotatg/clear-review](https://github.com/clawdbotatg/clear-review). This is the wedgie side.
+[austintgriffith/clear-review](https://github.com/austintgriffith/clear-review). This is the wedgie side.
 
 ## Today
 
@@ -13,7 +13,7 @@ Status: built (`wire/review.py`, `safe_review` in Safe Signer; wedgie.dev/clear/
 1. **Build.** `release.py` reads clear-review's latest round and its adds (`adds/<round>-<k>.json`). Each passed
    descriptor gets a proof to its root (root **c**, or an add's root). The signed round and adds go in
    `public/clear/<tag>/review.json`. Formats and rules: clear-review
-   [`docs/SIGNING.md`](https://github.com/clawdbotatg/clear-review/blob/main/docs/SIGNING.md).
+   [`docs/SIGNING.md`](https://github.com/austintgriffith/clear-review/blob/main/docs/SIGNING.md).
 2. **Page.** `src/safe/clear.ts` sends the round with the bundle.
 3. **Safe Signer.** Pin clear-review's public key. Check each signature once (bar while it runs) and save it:
    - round: keep root c and the round number; refuse a lower one.

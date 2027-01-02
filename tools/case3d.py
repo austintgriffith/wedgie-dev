@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# The 3D wedgie's geometry, from the MIT case (github.com/clawdbotatg/clawd-pico-case). Its
+# The 3D wedgie's geometry, from the MIT case (github.com/austintgriffith/clawd-pico-case). Its
 # renders/<rev>/viewer.html carries every part already assembled in one frame (mm; origin = LCD PCB
 # bottom-left, +y toward the joystick, +z out of the screen). We take the lid, base, the four button
 # caps (one mesh there: split here by x, A is the largest x) and the joystick cap, merge duplicate

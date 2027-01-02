@@ -277,7 +277,7 @@ done again or undone.
 
 ## How it's tested
 
-`tools/optigaprobe.py` in github.com/clawdbotatg/wedgie-dev runs every call above on a real Trust M and
+`tools/optigaprobe.py` in github.com/austintgriffith/wedgie-dev runs every call above on a real Trust M and
 checks the results on the computer (signatures, ECDH, hashes and RSA against Python's `cryptography`).
 It touches only things that can be redone: KEY3, RSA1, one data object and one counter (both put back),
 and sessions. It talks over one raw-REPL session (never restarts the wedgie). Last run, 2026-10-03, on a

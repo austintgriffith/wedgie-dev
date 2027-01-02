@@ -7,8 +7,8 @@ import { atomicArt, BOARD, BATTERY, CASE_FILES } from "../ui/atomic";
 import { ITEMS, type Item } from "../shop/catalog";
 import { WHY, STAR, wire } from "../shop/why";
 
-const CUR = "https://github.com/clawdbotatg/clawd-pico-case/blob/main/stl/current/";
-const AW = "https://github.com/clawdbotatg/clawd-pico-case/blob/main/stl/atomic-wedgie/";
+const CUR = "https://github.com/austintgriffith/clawd-pico-case/blob/main/stl/current/";
+const AW = "https://github.com/austintgriffith/clawd-pico-case/blob/main/stl/atomic-wedgie/";
 const usd = (c: number) => "$" + (c / 100).toFixed(c % 100 ? 2 : 0);
 const ext = (href: string, text: string, cls = "btn btn-xs") => `<a class="${cls}" href="${href}" target="_blank" rel="noopener">${text}</a>`;
 

@@ -468,7 +468,7 @@ export function wedgiePage(main: HTMLElement, id: string, go: (path: string) => 
   /** What the grey button copies: an agent reads the whole firmware for the five ways it could hurt you,
    *  then checks the files the page would install are that same code (hashes, the signed list, the keys). */
   function agentCheck(m: Manifest, cur: string | null | undefined) {
-    const site = location.origin, gh = "https://github.com/clawdbotatg/wedgie-dev";
+    const site = location.origin, gh = "https://github.com/austintgriffith/wedgie-dev";
     return `Please check this wedgie firmware before I install it.
 
 I'm on ${location.href}. It offers wedgie firmware ${m.version}${cur ? ` (mine is ${cur})` : ""}.

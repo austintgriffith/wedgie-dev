@@ -18,7 +18,7 @@ Be exact when someone builds or rebuilds one: **a wire in the wrong hole is the 
 | Pick your own parts and colors (a link per build) | https://wedgie.dev/build |
 | Put firmware on (BOOTSEL, wipe, latest) | https://wedgie.dev/reset |
 | Wipe, reinstall and test everything | https://wedgie.dev/test |
-| Case source (STLs, every iteration) | https://github.com/clawdbotatg/clawd-pico-case |
+| Case source (STLs, every iteration) | https://github.com/austintgriffith/clawd-pico-case |
 
 ## Parts
 
@@ -130,12 +130,12 @@ GP21, GP20, GP19, GP18, GND, GP17, GP16.
 
 ## The case
 
-A snap-together printed shell, no screws, MIT: https://github.com/clawdbotatg/clawd-pico-case (STLs in
+A snap-together printed shell, no screws, MIT: https://github.com/austintgriffith/clawd-pico-case (STLs in
 `stl/current/`: lid, base, joystick cap, 4 button caps).
 
 - **Print:** PETG, 0.16 mm layers, 4 walls, no supports. Lid face down, base floor down, caps flange down. Caps
   can be PETG or PLA.
-- **The joystick needs special settings:** https://github.com/clawdbotatg/clawd-pico-case/blob/main/stl/current/JOYSTICK-PRINT.md
+- **The joystick needs special settings:** https://github.com/austintgriffith/clawd-pico-case/blob/main/stl/current/JOYSTICK-PRINT.md
   Printed like the rest, it comes out bad.
 - **Colors:** white lid, black base, grey joystick; buttons 2 grey, 1 green (A), 1 red (Y). The buttons carry no
   letters: to people, A is "the green button", Y "the red button", B and X "the grey buttons".

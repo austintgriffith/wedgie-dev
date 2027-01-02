@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# The robot-checked descriptors wedgie.dev serves: clear-review's signed round (github.com/clawdbotatg/clear-review,
+# The robot-checked descriptors wedgie.dev serves: clear-review's signed round (github.com/austintgriffith/clear-review,
 # docs/SIGNING.md) as wire structures the Safe Signer app checks against that round's root, which it saves once it has
 # checked the round's signature with the key built into it. No new app per round: only the key is in the app.
 #

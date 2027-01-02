@@ -20,7 +20,7 @@ site: https://wedgie.dev
 skill_index: https://wedgie.dev/skill.md          # this file
 firmware: 0.3.93
 license: MIT (hardware design, case, firmware, site, art)
-source: https://github.com/clawdbotatg/wedgie-dev
+source: https://github.com/austintgriffith/wedgie-dev
 made_by: Austin Griffith and Gus Griffith, with @ClawdBotATG; sold by BuidlGuidl DAO LLC
 contact: wedgie@buidlguidl.com
 x: https://x.com/wedgiedev
@@ -188,11 +188,11 @@ https://instantwallet.io. Details: safe.md.
 
 | What | Where |
 |---|---|
-| Site, firmware, guides, shop | https://github.com/clawdbotatg/wedgie-dev |
-| The case (STLs) | https://github.com/clawdbotatg/clawd-pico-case |
+| Site, firmware, guides, shop | https://github.com/austintgriffith/wedgie-dev |
+| The case (STLs) | https://github.com/austintgriffith/clawd-pico-case |
 | Apps | https://github.com/clawdbotatg/wedgie-* (safe, secret, welcome, buttons, keypad, frog, grove, bunker, blocks, 2048, blackjack) |
 | App starter | https://github.com/clawdbotatg/wedgie-starter |
-| Instant Wallet | https://instantwallet.io · https://github.com/clawdbotatg/instant-wallet |
+| Instant Wallet | https://instantwallet.io · https://github.com/austintgriffith/instant-wallet |
 | Quantum-safe signing research (prototype) | https://github.com/clawdbotatg/wedgie-pq |
 | Firmware files and manifest | https://wedgie.dev/fw/manifest.json |
 | Help | wedgie@buidlguidl.com · X @wedgiedev · **Send a bug report** on a wedgie's page |

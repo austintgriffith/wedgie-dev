@@ -28,7 +28,7 @@ Part of the wedgie skills. Index: https://wedgie.dev/skill.md
 | Release keys can't be copied | Two keys, either signs: one in a Mac's Secure Enclave (Touch ID), one on a YubiKey (PIN + touch). No key file exists |
 | Keys never leave the chip | Made inside the Trust M / ATECC608. Not to the computer, not to wedgie.dev |
 | You can see full control was given | After FULL CONTROL a thin **red border** stays on every screen until a signed install puts it back to signed code |
-| Everything is open | MIT: https://github.com/clawdbotatg/wedgie-dev |
+| Everything is open | MIT: https://github.com/austintgriffith/wedgie-dev |
 
 ## Honest limits
 

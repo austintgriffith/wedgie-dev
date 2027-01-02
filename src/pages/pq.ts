@@ -22,7 +22,7 @@ const UPDATED = "December 10, 2026";
 const SPX = "https://github.com/nconsigny/SPHINCS-";
 const EF = "https://github.com/ethereum/lean-sphincs";
 const PQ = "https://github.com/clawdbotatg/wedgie-pq";
-const DOC = "https://github.com/clawdbotatg/wedgie-dev/blob/main/docs/RESEARCH-ROTATING-KEY.md";
+const DOC = "https://github.com/austintgriffith/wedgie-dev/blob/main/docs/RESEARCH-ROTATING-KEY.md";
 const out = (href: string, text: string) => `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
 const SRC = (f: string) => out(`${PQ}/blob/master/contracts/src/${f}.sol`, "the code");
 const THEIRS = (f: string) => out(`${SPX}/blob/main/src/${f}.sol`, "their code");

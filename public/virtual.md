@@ -46,7 +46,7 @@ wedgie.id                        // its board ID (EEE123)
 wedgie.speed                     // how fast it runs vs a real one
 ```
 
-From the repo (`github.com/clawdbotatg/wedgie-dev`): `node tools/emu.mjs` runs one headless with a curl API on
+From the repo (`github.com/austintgriffith/wedgie-dev`): `node tools/emu.mjs` runs one headless with a curl API on
 `localhost:4190` (status, screen, history, press, hold, open a wedgie.dev tab, click, eval, text, shot, wipe).
 Details: `docs/EMU.md` in the repo.
 
@@ -77,7 +77,7 @@ canvases in `#sb-pages`.
 ```
 
 ```
-git clone https://github.com/clawdbotatg/wedgie-dev && cd wedgie-dev && npm install
+git clone https://github.com/austintgriffith/wedgie-dev && cd wedgie-dev && npm install
 node tools/safechip.mjs --txs tx.json --shots shots/
 ```
 

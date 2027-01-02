@@ -136,4 +136,4 @@ how you harden it. Same team (BuidlGuidl), MIT, built from audited Safe contract
   recovery alerts by email, Telegram or push.
 - **Instant Wallet Safes show on wedgie.dev/safe too** (a card with Instant Wallet's logo and Open). wedgie.dev/safe
   is the backup way in; the escape hatch is any Safe tool.
-- Source: https://github.com/clawdbotatg/instant-wallet
+- Source: https://github.com/austintgriffith/instant-wallet
