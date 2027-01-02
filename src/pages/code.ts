@@ -10,7 +10,7 @@ import { loadRepo } from "../apps/repos";
 import { checkAppJson } from "../apps/appjson.mjs";
 import type { VirtualWedgie, ExtraApp } from "../emu";
 
-const STARTER = "clawdbotatg/wedgie-starter";
+const STARTER = "austintgriffith/wedgie-starter";
 const PROMPT = "Read https://wedgie.dev/code.md, then make me a wedgie app: ";
 const KEY_HELP = `<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> joystick · <kbd>Space</kbd> press it in · <kbd>J</kbd><kbd>K</kbd><kbd>L</kbd><kbd>;</kbd> A B X Y · <kbd>R</kbd> run again`;
 

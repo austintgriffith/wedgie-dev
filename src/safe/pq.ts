@@ -2,7 +2,7 @@
 // (austintgriffith/wedgie-pqsafe) and its key is a leanSPHINCS key (the Ethereum Foundation's,
 // github.com/ethereum/lean-sphincs): hashes only, a 5,646-byte signature, the scheme proven secure in Lean. On
 // chain its signatures are checked by their own verifier, byte for byte; the key's contract is our LeanKey
-// (clawdbotatg/wedgie-pq). The chip's P-256 key signs too and the Safe's owner is BothSigner.sol: it needs both,
+// (austintgriffith/wedgie-pq). The chip's P-256 key signs too and the Safe's owner is BothSigner.sol: it needs both,
 // so a copied post-quantum key or a fault in its check moves nothing without the chip.
 // From app version 14 (12-09). Version 13's key was leanSphincs-f (nconsigny/SPHINCS-): its Safes are at /pqsafe13.
 // wedgie.dev/slhdsasafe is the same page for SLH-DSA, the NIST standard (SLH-DSA Safe Signer; version 12's key).

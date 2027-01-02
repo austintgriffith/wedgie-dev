@@ -121,7 +121,7 @@ https://wedgie.dev/connect or `python3 wedgie.py use <mod>`. One app runs at a t
 
 **Any public GitHub repo** with a `wedgie.json` can be added on a wedgie's page (Software, "Apps from a GitHub
 repo"). It is not signed and installs with full access: only repos you trust. Make one: code.md; starter:
-https://github.com/clawdbotatg/wedgie-starter. Get it on the shelf: email the repo to wedgie@buidlguidl.com.
+https://github.com/austintgriffith/wedgie-starter. Get it on the shelf: email the repo to wedgie@buidlguidl.com.
 
 **The internet** (firmware 0.3.61+): a wedgie has none, but an app can use its computer's. It lists the sites in
 wedgie.json (`"net"`) and calls `net.get(url)`, `net.chain(...)` or `net.price()`; the wedgie's page on wedgie.dev
@@ -191,9 +191,9 @@ https://instantwallet.io. Details: safe.md.
 | Site, firmware, guides, shop | https://github.com/austintgriffith/wedgie-dev |
 | The case (STLs) | https://github.com/austintgriffith/clawd-pico-case |
 | Apps | https://github.com/clawdbotatg/wedgie-* (safe, secret, welcome, buttons, keypad, frog, grove, bunker, blocks, 2048, blackjack) |
-| App starter | https://github.com/clawdbotatg/wedgie-starter |
+| App starter | https://github.com/austintgriffith/wedgie-starter |
 | Instant Wallet | https://instantwallet.io · https://github.com/austintgriffith/instant-wallet |
-| Quantum-safe signing research (prototype) | https://github.com/clawdbotatg/wedgie-pq |
+| Quantum-safe signing research (prototype) | https://github.com/austintgriffith/wedgie-pq |
 | Firmware files and manifest | https://wedgie.dev/fw/manifest.json |
 | Help | wedgie@buidlguidl.com · X @wedgiedev · **Send a bug report** on a wedgie's page |
 

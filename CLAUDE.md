@@ -63,7 +63,7 @@ The inbox: `python3 tools/mail.py list|read|send` (Gmail app password). Google 2
    soft-reset just to restart the app. Details: `firmware/boot.py`.
 7. **Locked:** a host gets the REPL only after a real A press (`slot.let_in`). Never add a way around it.
 8. **Busy = the boot logo + bar** (`ui.progress`), one look (`firmware/ui.py`). Never "working...".
-9. **Apps live in their own repos** (`austintgriffith/wedgie-*`; `wedgie-pq` and `wedgie-starter` are still on `clawdbotatg`). Shelf: `node tools/community.mjs add|update`,
+9. **Apps live in their own repos** (`austintgriffith/wedgie-*`). Shelf: `node tools/community.mjs add|update`,
    `node tools/sign.mjs`, commit.
 10. **Saves** (`/saves/<app>/`) are never touched by an install or update.
 11. Nothing touches `navigator.serial` until the user tapped Connect (Mac Bluetooth prompt).

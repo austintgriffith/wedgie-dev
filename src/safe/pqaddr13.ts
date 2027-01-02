@@ -4,7 +4,7 @@
 //
 // The key is a leanSphincs-f key (SPHINCS-, github.com/nconsigny/SPHINCS-, by Nicolas Consigny). Its contract
 // on chain is SPHINCS-'s own SphincsOwnerAccount, and its signatures are checked by SPHINCS-'s own verifier,
-// both byte for byte (clawdbotatg/wedgie-pq LeanSafeFactory.sol). No address depends on a factory of ours: the
+// both byte for byte (austintgriffith/wedgie-pq LeanSafeFactory.sol). No address depends on a factory of ours: the
 // verifier, the key's contract and the BothSigner are where the deterministic deployer puts them (salt 0), the
 // P-256 signer where Safe's passkey factory does (E.signerAddress), the Safe where Safe's factory does. The
 // factory only makes them in one transaction. PQ Safe Signer works the same owner out on the wedgie

@@ -2,7 +2,7 @@
 // browser, the way their contract does: /pqsafe checks what the wedgie signed before it is used.
 // Hashes only: keccak256(P || address || payload), cut to 16 bytes. One tree of height 26, 20 FORS trees of
 // height 9, a WOTS+C one-time key of 64 chains (2 bits each, digits summing to 122). 4,660 bytes.
-// The same steps as the wedgie's own check (clawdbotatg/wedgie-pq mp/lsf/lsf.c lsf_verify), which gives their
+// The same steps as the wedgie's own check (austintgriffith/wedgie-pq mp/lsf/lsf.c lsf_verify), which gives their
 // test vectors byte for byte. tools/test_lsf.mjs runs this against that signer.
 import { keccak256, cat } from "../safe/eth.ts";
 

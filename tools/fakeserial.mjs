@@ -45,7 +45,7 @@ if (!man.signed) {
   await ctx.route("**/fw/manifest.json", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify({ ...man, signed: true }) }));
   await ctx.route("**/fw/release.txt", (r) => r.fulfill({ contentType: "text/plain", body: `wedgie-release 1\nversion ${man.version}\n` + [...man.files].sort((a, b) => a.name < b.name ? -1 : 1).map((f) => `${f.sha256}  ${f.name}\n`).join("") }));
 }
-// Apps from GitHub repos, faked: clawdbotatg/wedgie-starter from the local starter folder, someone/vault from
+// Apps from GitHub repos, faked: austintgriffith/wedgie-starter from the local starter folder, someone/vault from
 // VAULT_REPO (an app that needs the ATECC608 and has USB to itself, two files).
 const starter = join(homedir(), "clawd/wedgie-starter");
 const VAULT_REPO = {
@@ -142,12 +142,12 @@ const addRepo = async (repo) => {
   await page.fill("#d-repo", repo);
   await page.click("#d-repo-form button");
 };
-await addRepo("clawdbotatg/wedgie-starter");
+await addRepo("austintgriffith/wedgie-starter");
 await wait(() => document.querySelector('#d-shelf .cart-slot[data-mod="dodge"] .cart-from.unreviewed'), null, 15000, "Dodge on the shelf, not reviewed");
 await pickApp("dodge", "Dodge on");
 let f = await files(2);
 const aD = await appsOn(2);
-check(!f.includes("buttons.py") && f.includes("dodge.py") && aD?.[0]?.repo === "clawdbotatg/wedgie-starter" && JSON.stringify(aD[0].files) === '["dodge.py"]', "switched: buttons.py gone; a repo's app goes on, apps.json names its repo and files: " + JSON.stringify(aD));
+check(!f.includes("buttons.py") && f.includes("dodge.py") && aD?.[0]?.repo === "austintgriffith/wedgie-starter" && JSON.stringify(aD[0].files) === '["dodge.py"]', "switched: buttons.py gone; a repo's app goes on, apps.json names its repo and files: " + JSON.stringify(aD));
 // switch again, to a repo app with two files that has USB to itself: the repo app's files come off by apps.json's list
 await addRepo("someone/vault");
 await wait(() => document.querySelector('#d-shelf .cart-slot[data-mod="vault"] .cart-from.unreviewed'), null, 15000, "Vault on the shelf, not reviewed");

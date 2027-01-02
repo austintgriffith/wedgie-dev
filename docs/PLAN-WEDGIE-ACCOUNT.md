@@ -10,7 +10,7 @@ The wedgie's address today is Safe's passkey signer contract (safe-modules passk
 - Money sent to it is lost forever: it has no way to send anything out, and its code can never change
   (the address is a hash of the code and the key).
 - Its key can never change. Rotating keys (`RESEARCH-ROTATING-KEY.md`) or moving to quantum-safe hash
-  signatures (`clawdbotatg/wedgie-pq`) means a new address in every Safe, every time.
+  signatures (`austintgriffith/wedgie-pq`) means a new address in every Safe, every time.
 
 ## What we want
 

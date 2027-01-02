@@ -4,7 +4,7 @@
 //
 // The key is a leanSPHINCS key (the Ethereum Foundation's, github.com/ethereum/lean-sphincs). Its signatures are
 // checked on chain by their own verifier, byte for byte. Its contract on chain is our LeanKey, which holds the key
-// and hands each signature to that verifier (clawdbotatg/wedgie-pq). No address depends on a factory of ours: the
+// and hands each signature to that verifier (austintgriffith/wedgie-pq). No address depends on a factory of ours: the
 // verifier, the key's contract and the BothSigner are where the deterministic deployer puts them (salt 0), the
 // P-256 signer where Safe's passkey factory does (E.signerAddress), the Safe where Safe's factory does. The
 // factory only makes them in one transaction. PQ Safe Signer works the same owner out on the wedgie

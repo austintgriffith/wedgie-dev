@@ -11,7 +11,7 @@ import { join } from "node:path";
 const [site = "http://localhost:4173", out = "shots", starter = join(homedir(), "clawd/wedgie-starter")] = process.argv.slice(2);
 mkdirSync(out, { recursive: true });
 const repos = {
-  "clawdbotatg/wedgie-starter": starter,
+  "austintgriffith/wedgie-starter": starter,
   "someone/broken": { "wedgie.json": JSON.stringify({ apps: [{ mod: "lcd", name: "Bad", files: ["x.py"] }] }) },
 };
 const SHA = "0123456789abcdef0123456789abcdef01234567";
@@ -44,7 +44,7 @@ try {
   await page.evaluate(() => { for (const k of Object.keys(localStorage)) if (k.startsWith("wedgie.emu.")) localStorage.removeItem(k); });
 
   // A GitHub repo: the starter's one app starts by itself.
-  await page.fill("#c-repo", "clawdbotatg/wedgie-starter");
+  await page.fill("#c-repo", "austintgriffith/wedgie-starter");
   await page.click("#c-try button");
   await page.waitForSelector("#c-shelf button.cart", { timeout: 20000 });
   check(await page.locator("#c-shelf .cart-name").first().textContent() === "Dodge", "the starter repo's Dodge is on the shelf");

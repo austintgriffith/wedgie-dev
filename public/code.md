@@ -21,7 +21,7 @@ The virtual wedgie (real firmware in a browser tab): https://wedgie.dev/virtual.
 ## The loop
 
 1. Make the folder: `wedgie.json` + your files (start from the template below, or copy
-   https://github.com/clawdbotatg/wedgie-starter, a small complete game).
+   https://github.com/austintgriffith/wedgie-starter, a small complete game).
 2. Tell the person: open https://wedgie.dev/code in Chrome, press **Open a folder**, pick this folder.
    Their app runs in an emulated wedgie right there, and **runs again by itself every time you save a
    file**. Keys: `W A S D` joystick, `Space` press the joystick in, `J K L ;` are A B X Y, `R` runs it
@@ -143,7 +143,7 @@ https://wedgie.dev/virtual.md
 `wedgie.json` that names the entry. (A Timer app, which starts itself at import, also works, but has
 nothing this lacks. Don't install a loop like this as one bare file with `wedgie.py install app.py`: with
 no wedgie.json there's no `entry`, and a loop that starts at import keeps USB from answering.) The full
-game with sprites and saves: https://github.com/clawdbotatg/wedgie-starter/blob/main/dodge/dodge.py
+game with sprites and saves: https://github.com/austintgriffith/wedgie-starter/blob/main/dodge/dodge.py
 
 ```python
 import time
@@ -380,7 +380,7 @@ for i in range(51, 0, -1):          # a fair shuffle: Fisher-Yates, every swap f
   detects that and uses the Pico's own generator, and `rand_source()` says so. So does the /code
   emulator, which has no chip.
 - For looks (star fields, particles) plain `random` is fine and faster.
-- Example: Hi-Lo, https://github.com/clawdbotatg/wedgie-starter/blob/main/hilo/hilo.py
+- Example: Hi-Lo, https://github.com/austintgriffith/wedgie-starter/blob/main/hilo/hilo.py
 
 **More from the chip** (Trust M: keys that never leave it, signatures, ECDH, RSA, counters, storage):
 `import optiga`, firmware 0.3.17+. Every call, with examples and timings: https://wedgie.dev/trustm.md

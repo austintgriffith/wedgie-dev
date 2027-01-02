@@ -1,5 +1,5 @@
 // src/pq/lsp.ts (the browser's leanSPHINCS check on /pqsafe) against the wedgie's signer built for this
-// computer (clawdbotatg/wedgie-pq mp/lsp/lsp.c, which gives ethereum/lean-sphincs's own test vectors byte for
+// computer (austintgriffith/wedgie-pq mp/lsp/lsp.c, which gives ethereum/lean-sphincs's own test vectors byte for
 // byte).
 //   cc -O2 -DLSP_HOST -o /tmp/lsphost ../wedgie-pq/mp/lsp/lsp.c && node tools/test_lsp.mjs /tmp/lsphost
 import { execFileSync } from "node:child_process";

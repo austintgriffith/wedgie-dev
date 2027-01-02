@@ -1,5 +1,5 @@
 // src/pq/lsf.ts (the browser's leanSphincs-f check on /pqsafe) against the wedgie's signer built for this
-// computer (clawdbotatg/wedgie-pq mp/lsf/lsf.c, which gives SPHINCS-'s own test vectors byte for byte: its
+// computer (austintgriffith/wedgie-pq mp/lsf/lsf.c, which gives SPHINCS-'s own test vectors byte for byte: its
 // tools/check_lsf.py).
 //   cc -O2 -DLSF_HOST -o /tmp/lsfhost ../wedgie-pq/mp/lsf/lsf.c && node tools/test_lsf.mjs /tmp/lsfhost
 import { execFileSync } from "node:child_process";

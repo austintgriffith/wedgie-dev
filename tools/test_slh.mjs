@@ -1,5 +1,5 @@
 // src/pq/slh.ts (the browser's SLH-DSA check on /pq) against the wedgie's signer built for this computer
-// (clawdbotatg/wedgie-pq mp/slh/slh.c, whose signatures OpenSSL accepts: its tools/check_slh.py).
+// (austintgriffith/wedgie-pq mp/slh/slh.c, whose signatures OpenSSL accepts: its tools/check_slh.py).
 //   cc -O2 -DSLH_HOST -o /tmp/slhhost ../wedgie-pq/mp/slh/slh.c && node tools/test_slh.mjs /tmp/slhhost
 import { execFileSync } from "node:child_process";
 import { randomBytes } from "node:crypto";

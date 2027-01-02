@@ -1,6 +1,6 @@
 // /pq: the post-quantum plan, short. What a quantum computer breaks on a wedgie, the fix (hash signatures),
 // what already runs on a real wedgie and what's left. The long version: docs/RESEARCH-ROTATING-KEY.md and
-// clawdbotatg/wedgie-pq (the numbers here are from its README). What runs today: /pqsafe (a test, not audited):
+// austintgriffith/wedgie-pq (the numbers here are from its README). What runs today: /pqsafe (a test, not audited):
 // a Safe whose owner needs two keys, SLH-DSA and the chip's P-256 (12-05). "On chain" lists what is deployed.
 // 12-07 the plan moved to SPHINCS- (leanSphincs-f, nconsigny/SPHINCS-): their verifier, byte for byte. Its factory
 // is on chain. 12-08: PQ Safe Signer 13 is on the shelf and /pqsafe uses it (firmware 0.3.92 fills its bar); a real
@@ -21,7 +21,7 @@ import type { SlhSet } from "../pq/slh";
 const UPDATED = "December 10, 2026";
 const SPX = "https://github.com/nconsigny/SPHINCS-";
 const EF = "https://github.com/ethereum/lean-sphincs";
-const PQ = "https://github.com/clawdbotatg/wedgie-pq";
+const PQ = "https://github.com/austintgriffith/wedgie-pq";
 const DOC = "https://github.com/austintgriffith/wedgie-dev/blob/main/docs/RESEARCH-ROTATING-KEY.md";
 const out = (href: string, text: string) => `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
 const SRC = (f: string) => out(`${PQ}/blob/master/contracts/src/${f}.sol`, "the code");
@@ -99,7 +99,7 @@ const PAGE = `
   <tr><td>Signature size</td><td>2 KB</td></tr>
 </table>
 <p>The simple contract above would use SHA-256. That version is not built or timed yet.</p>
-<p>The code: ${out(PQ, "clawdbotatg/wedgie-pq")}. A prototype, not audited. Don't put money on it.</p>
+<p>The code: ${out(PQ, "austintgriffith/wedgie-pq")}. A prototype, not audited. Don't put money on it.</p>
 
 <h2>The second: SLH-DSA</h2>
 <p>SLH-DSA is the standard hash signature (NIST FIPS 205). It is the same chains, stacked into a big tree.</p>
@@ -118,7 +118,7 @@ const PAGE = `
   <tr><td>Gas for a Safe to send</td><td>2.75M</td><td>1.1M</td></tr>
 </table>
 <p>The hashing is plain C, not tuned yet.</p>
-<p>The <a href="https://github.com/clawdbotatg/wedgie-pq/blob/master/contracts/src/SlhSigner.sol" target="_blank" rel="noopener">owner contract</a> is written: a Safe owner that is an SLH-DSA key. It is on Ethereum and Base, and a Safe with it as its only owner has sent ETH on Ethereum. Not audited by people.</p>
+<p>The <a href="https://github.com/austintgriffith/wedgie-pq/blob/master/contracts/src/SlhSigner.sol" target="_blank" rel="noopener">owner contract</a> is written: a Safe owner that is an SLH-DSA key. It is on Ethereum and Base, and a Safe with it as its only owner has sent ETH on Ethereum. Not audited by people.</p>
 
 <h2>Try it</h2>
 <div class="pq-try">

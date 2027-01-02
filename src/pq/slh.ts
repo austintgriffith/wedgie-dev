@@ -1,5 +1,5 @@
 // Checks an SLH-DSA signature (FIPS 205; the SHA2-128s and SHA2-128f sets) in the browser. /pq uses it on
-// what a wedgie signed. Signing is the wedgie's job (clawdbotatg/wedgie-pq, mp/slh/slh.c); this file only
+// what a wedgie signed. Signing is the wedgie's job (austintgriffith/wedgie-pq, mp/slh/slh.c); this file only
 // checks. tools/test_slh.mjs runs it against signatures OpenSSL also accepts.
 import { sha256 } from "@noble/hashes/sha2";
 
