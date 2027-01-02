@@ -34,7 +34,7 @@ const HIDE = ["registry/uniswap/calldata-UniswapV3Router02.json"];
 const VERDICTS = {
   match: ["matches the registry", "good", "Shows exactly what the registry's test expects."],
   onpurpose: ["close match", "good", "Same as the registry's test, except where a wedgie shows less or more on purpose: an address for a name it can't check, a short amount, an unknown token in red."],
-  ours: ["our descriptor", "good", "Read with our own descriptor (clawdbotatg/clear-descriptors), in our words."],
+  ours: ["our descriptor", "good", "Read with our own descriptor (austintgriffith/clear-descriptors), in our words."],
   differs: ["differs from the registry", "warn", "A wedgie shows something the registry's test doesn't expect."],
   refused: ["can't read", "bad", "A wedgie can't read this one: the big red page. A still signs."],
   broke: ["broke", "bad", "The app failed on this one. A bug to fix."],

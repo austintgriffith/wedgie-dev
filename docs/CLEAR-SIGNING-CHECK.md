@@ -1,7 +1,7 @@
 # Clear signing: what shipped, what a human must see
 
 Goal (Austin, 10-27): every Safe Signer screen comes from an ERC-7730 descriptor (the EF registry's or ours in
-[clear-descriptors](https://github.com/clawdbotatg/clear-descriptors)), one reader, no hand-written dapp code. Shipped first, tested after: every item below passed on
+[clear-descriptors](https://github.com/austintgriffith/clear-descriptors)), one reader, no hand-written dapp code. Shipped first, tested after: every item below passed on
 the virtual wedgie (`tools/safechip.mjs`), and **none has been seen on a real wedgie yet**. Screens of each:
 wedgie.dev/clear.
 

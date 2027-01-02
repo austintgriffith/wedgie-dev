@@ -29,7 +29,7 @@ CLEAR_MAX = 10000   # bytes of bundle the app made with this release takes (safe
 # with when no descriptor is under its own address. Only ERC-20 for now: ERC-721's approve has the same selector.
 GENERIC = {"ercs/calldata-erc20-tokens.json"}
 ANY = "0x7730773077307730773077307730773077307730"
-# ours, on top of the registry: a clawdbotatg/clear-descriptors checkout beside this repo (its show.json "add")
+# ours, on top of the registry: a austintgriffith/clear-descriptors checkout beside this repo (its show.json "add")
 OURS = os.environ.get("CLEAR_DESCRIPTORS") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "clear-descriptors")
 TOKEN_LIST = "https://tokens.uniswap.org"
 # then CoinGecko's top 1,000 coins by market cap, on the chains it lists (decimals from its per-chain token lists).
