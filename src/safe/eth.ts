@@ -1,6 +1,6 @@
 // The little Ethereum the /safe page needs, without a library: keccak256, ABI words, the Safe tx hash,
 // a wedgie's signer address (CREATE2, no RPC), and the Safe signature for it. The wedgie app is
-// clawdbotatg/wedgie-safe; it works out the same hash itself and signs only on a real A press.
+// austintgriffith/wedgie-safe; it works out the same hash itself and signs only on a real A press.
 
 const RC = [
   0x1n, 0x8082n, 0x800000000000808an, 0x8000000080008000n, 0x808bn, 0x80000001n, 0x8000000080008081n,

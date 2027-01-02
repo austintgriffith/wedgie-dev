@@ -15,7 +15,7 @@
 //     only). Every answer checked, every missed try counted, temperature and VSYS watched (bench.py shake);
 //  6. on its screen: each button alone, in order; the joystick's 4 diagonals (two directions, never IN);
 //     then each button again, filling the screen with its color.
-// It ends with the latest firmware and Welcome (clawdbotatg/wedgie-welcome), the intro a new wedgie plays
+// It ends with the latest firmware and Welcome (austintgriffith/wedgie-welcome), the intro a new wedgie plays
 // until its person picks real software at /connect.
 // A wedgie already on the latest firmware also gets "Test only": steps 4-6, nothing wiped or written (the
 // second pass, once its case is on). A on its screen lets the page in; after, it goes back to its app.

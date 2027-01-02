@@ -438,7 +438,7 @@ n = int(net.chain(8453, "eth_blockNumber"), 16)      # a chain read: eth_call, e
   reaches the app or the page); read methods only; usually under a second. Chains: 1 Ethereum, 8453 Base, 10
   Optimism, 42161 Arbitrum, 137 Polygon, and more. Not waiting: `rid = net.ask({"chain": 1, "method": "eth_blockNumber"})`, then
   `net.answer(rid)` each frame (None till it's in). A url ask (and chain 1) does the whole fetch before it returns.
-- Full examples: https://github.com/clawdbotatg/wedgie-ethprice, https://github.com/clawdbotatg/wedgie-ticker
+- Full examples: https://github.com/austintgriffith/wedgie-ethprice, https://github.com/clawdbotatg/wedgie-ticker
 
 ## The rest of the hardware
 

@@ -13,7 +13,7 @@ from cryptography.hazmat.primitives import serialization
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
 ROOT = Path(__file__).resolve().parent.parent
-app = Path(sys.argv[sys.argv.index("--app") + 1]) if "--app" in sys.argv else ROOT / "community/clawdbotatg/wedgie-secret"
+app = Path(sys.argv[sys.argv.index("--app") + 1]) if "--app" in sys.argv else ROOT / "community/austintgriffith/wedgie-secret"
 
 
 class _Aes:                                         # MicroPython's cryptolib.aes, CBC only

@@ -106,18 +106,18 @@ https://wedgie.dev/connect or `python3 wedgie.py use <mod>`. One app runs at a t
 
 | App | mod | Repo | What |
 |---|---|---|---|
-| Safe Signer | safe | clawdbotatg/wedgie-safe | sign Safe{Wallet} transactions with a key made and locked for good in the chip (safe.md) |
-| Secrets | secret | clawdbotatg/wedgie-secret | chat where only your wedgie can read what you get; at https://wedgie.dev/secret |
-| Welcome | welcome | clawdbotatg/wedgie-welcome | what a new wedgie plays: a little guy on a stage, slides about the wedgie, checks of this one's chip and buttons |
-| Buttons | buttons | clawdbotatg/wedgie-buttons | checks every button and diagonal, then a game |
-| Keypad | keypad | clawdbotatg/wedgie-keypad | a PIN pad and a keyboard; `pin()` and `text()` for your app |
-| Frog | frog | clawdbotatg/wedgie-frog | a pet frog: hatch, name, feed, play |
-| Crystal Grove | grove | clawdbotatg/wedgie-grove | a knight in a big world; slash bushes for crystals |
-| Demon Bunker | bunker | clawdbotatg/wedgie-bunker | a first-person shooter |
-| Blocks | blocks | clawdbotatg/wedgie-blocks | falling blocks |
-| 2048 | g2048 | clawdbotatg/wedgie-2048 | slide the tiles |
-| Blackjack | blackjack | clawdbotatg/wedgie-blackjack | beat the dealer; the secure chip shuffles |
-| ETH Price | ethprice | clawdbotatg/wedgie-ethprice | the ETH price and the newest Ethereum and Base blocks (uses the internet, below) |
+| Safe Signer | safe | austintgriffith/wedgie-safe | sign Safe{Wallet} transactions with a key made and locked for good in the chip (safe.md) |
+| Secrets | secret | austintgriffith/wedgie-secret | chat where only your wedgie can read what you get; at https://wedgie.dev/secret |
+| Welcome | welcome | austintgriffith/wedgie-welcome | what a new wedgie plays: a little guy on a stage, slides about the wedgie, checks of this one's chip and buttons |
+| Buttons | buttons | austintgriffith/wedgie-buttons | checks every button and diagonal, then a game |
+| Keypad | keypad | austintgriffith/wedgie-keypad | a PIN pad and a keyboard; `pin()` and `text()` for your app |
+| Frog | frog | austintgriffith/wedgie-frog | a pet frog: hatch, name, feed, play |
+| Crystal Grove | grove | austintgriffith/wedgie-grove | a knight in a big world; slash bushes for crystals |
+| Demon Bunker | bunker | austintgriffith/wedgie-bunker | a first-person shooter |
+| Blocks | blocks | austintgriffith/wedgie-blocks | falling blocks |
+| 2048 | g2048 | austintgriffith/wedgie-2048 | slide the tiles |
+| Blackjack | blackjack | austintgriffith/wedgie-blackjack | beat the dealer; the secure chip shuffles |
+| ETH Price | ethprice | austintgriffith/wedgie-ethprice | the ETH price and the newest Ethereum and Base blocks (uses the internet, below) |
 
 **Any public GitHub repo** with a `wedgie.json` can be added on a wedgie's page (Software, "Apps from a GitHub
 repo"). It is not signed and installs with full access: only repos you trust. Make one: code.md; starter:

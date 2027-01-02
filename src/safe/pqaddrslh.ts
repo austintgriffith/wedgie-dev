@@ -1,5 +1,5 @@
 // wedgie.dev/slhdsasafe: where an SLH-DSA key's owner contracts and its Safes are (SLH-DSA Safe Signer,
-// clawdbotatg/wedgie-slhdsasafe). This is PQ Safe Signer 12's address code, back as it was (wedgie-dev a5ad6d13):
+// austintgriffith/wedgie-slhdsasafe). This is PQ Safe Signer 12's address code, back as it was (wedgie-dev a5ad6d13):
 // the key and its labels are the same, so version 12's Safes are found here.
 // Worked out here: never taken from a chain's answer, because money goes to them (review 11-30 F9; 12-02 T1, T2).
 // Its own file, with nothing but ./eth, so tools/test_pqaddr.mjs can check it against addresses the factories

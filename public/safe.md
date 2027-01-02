@@ -12,11 +12,11 @@ secure chip and never leaves it; nothing signs until a person presses the green 
 
 | Thing | Where |
 |---|---|
-| The wedgie app | **Safe Signer**, `clawdbotatg/wedgie-safe`, on the shelf (install at https://wedgie.dev/connect) |
+| The wedgie app | **Safe Signer**, `austintgriffith/wedgie-safe`, on the shelf (install at https://wedgie.dev/connect) |
 | The web page | https://wedgie.dev/safe (Chrome or Edge on a computer; it talks to the wedgie over USB) |
 | One Safe | `https://wedgie.dev/safe/<chainId>:<address>`, its settings at `.../settings` |
 | The passkey wallet | https://instantwallet.io (Instant Wallet, below) |
-| Source | https://github.com/clawdbotatg/wedgie-safe |
+| Source | https://github.com/austintgriffith/wedgie-safe |
 
 ## The key
 
@@ -114,7 +114,7 @@ One JSON line each way, on the same serial port as the firmware (usb.md). The pa
   yet, `lock` = an old key waiting to be locked, `swap` = someone else's key), `"safe_chunk"`, `"safe_clear"`
   (the data tag it trusts).
 - A line is at most 6 KB; calldata at most 8000 bytes; a clear-signing bundle at most 6000 bytes.
-- Full details: https://github.com/clawdbotatg/wedgie-safe
+- Full details: https://github.com/austintgriffith/wedgie-safe
 
 ## Instant Wallet (instantwallet.io)
 

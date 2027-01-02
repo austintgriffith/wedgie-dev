@@ -1,6 +1,6 @@
 // node tools/safefork.mjs: /safe's Ethereum on a Base fork (anvil), end to end, through the page's own
 // src/safe/eth.ts. anvil's unlocked accounts play the browser wallet (eth_sendTransaction,
-// eth_signTypedData_v4); a P-256 key here plays the wedgie, signing exactly what clawdbotatg/wedgie-safe's
+// eth_signTypedData_v4); a P-256 key here plays the wedgie, signing exactly what austintgriffith/wedgie-safe's
 // safe.py signs (webauthn_digest). Checks:
 //   - the signer address eth.ts works out = the factory's getSigner
 //   - a new Safe (one transaction: signer contract + Safe) with the wedgie + a wallet, 2 of 2

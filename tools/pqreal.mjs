@@ -1,4 +1,4 @@
-// PQ Safe Signer (clawdbotatg/wedgie-pqsafe) on a virtual RP2040 WITH a secure chip (src/chip/trustm.ts, the
+// PQ Safe Signer (austintgriffith/wedgie-pqsafe) on a virtual RP2040 WITH a secure chip (src/chip/trustm.ts, the
 // software Trust M): the whole of what a person does, on a real heap. A new wedgie makes its key (both
 // questions answered with green), then signs "add an owner" for a Safe that needs both keys, the bundle sent
 // as wedgie.dev/pqsafe sends it. tools/pqchip.mjs has no secure chip and stubs the second key, so it never

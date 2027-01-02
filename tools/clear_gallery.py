@@ -4,7 +4,7 @@
 # page saved. No dapp is added by hand.
 #   python3 tools/clear_gallery.py run <registry checkout> <work dir> [--jobs 12] [--only <text in the test file's path>]
 #                                      [--usage usage.json]     the most used first, so a stopped run has the top ones
-#       the registry at the commit the shelf's data was made from (community/clawdbotatg/wedgie-safe/safe_roots.py
+#       the registry at the commit the shelf's data was made from (community/austintgriffith/wedgie-safe/safe_roots.py
 #       names it). ~12 s of one core a transaction; a second run does only what's missing. Writes <work>/txs.json,
 #       <work>/shots/<id>-<n>.png, <work>/log/<part>.txt
 #   python3 tools/clear_gallery.py publish <work dir> [results.json] [usage.json]
@@ -38,9 +38,9 @@ PART = 40           # transactions a virtual chip (one boot, ~35 s)
 def shelf():
     """What a wedgie gets today: {"app": Safe Signer's version, "data": its clear-signing data, "registry": the
     registry commit that data was made from, "sha": wedgie-safe's commit}."""
-    d = os.path.join(root, "community", "clawdbotatg", "wedgie-safe")
+    d = os.path.join(root, "community", "austintgriffith", "wedgie-safe")
     roots = open(os.path.join(d, "safe_roots.py")).read()
-    repo = next(r for r in json.load(open(os.path.join(root, "community.json")))["repos"] if r["repo"] == "clawdbotatg/wedgie-safe")
+    repo = next(r for r in json.load(open(os.path.join(root, "community.json")))["repos"] if r["repo"] == "austintgriffith/wedgie-safe")
     return {"app": repo["version"]["safe"],
             "data": re.search(r'TAG = "(\w+)"', roots).group(1), "registry": re.search(r"Registry (\w+)", roots).group(1), "sha": repo["sha"]}
 
@@ -250,7 +250,7 @@ def usage(out):
 
 def missing(u):
     """The busiest mainnet calls the shelf's clear-signing data has no descriptor for."""
-    tag = re.search(r'TAG = "(\w+)"', open(os.path.join(root, "community", "clawdbotatg", "wedgie-safe", "safe_roots.py")).read()).group(1)
+    tag = re.search(r'TAG = "(\w+)"', open(os.path.join(root, "community", "austintgriffith", "wedgie-safe", "safe_roots.py")).read()).group(1)
     base = os.path.join(root, "public", "clear", tag, "1")
     have = lambda a: set(json.load(open(os.path.join(base, a + ".json")))) if os.path.exists(os.path.join(base, a + ".json")) else set()
     anyone = have("0x7730773077307730773077307730773077307730")       # wire/release.py's ANY: every ERC-20
@@ -396,7 +396,7 @@ def refresh(base, jobs, usage_only):
     os.makedirs(base, exist_ok=True)
     reg, app = os.path.join(base, "registry"), os.path.join(base, "wedgie-safe")
     for d, url, at in ((reg, "https://github.com/ethereum/clear-signing-erc7730-registry", s["registry"]),
-                       (app, "https://github.com/clawdbotatg/wedgie-safe", s["sha"])):
+                       (app, "https://github.com/austintgriffith/wedgie-safe", s["sha"])):
         if not os.path.isdir(d):
             sh("git", "clone", "-q", url, d)
         if subprocess.run(["git", "-C", d, "cat-file", "-e", at + "^{commit}"], capture_output=True).returncode:

@@ -1,5 +1,5 @@
 // wedgie.dev/safe: a wedgie as a signer on a Safe. The wedgie runs the Safe Signer app
-// (clawdbotatg/wedgie-safe): its key lives in the secure chip (ATECC608 or Trust M), it shows each transaction and signs on A.
+// (austintgriffith/wedgie-safe): its key lives in the secure chip (ATECC608 or Trust M), it shows each transaction and signs on A.
 // Its key is a Safe owner through Safe's passkey signer contract (eth.ts signerAddress, no RPC).
 // Three views, one page (history.pushState between them, so the wedgie's key is read once), laid out like
 // Instant Wallet: a big balance, three buttons, then what's waiting, what it holds, what happened.

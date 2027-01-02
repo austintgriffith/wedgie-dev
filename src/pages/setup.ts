@@ -1,7 +1,7 @@
 // /connect's "set it up" card: a board that has no wedgie firmware yet, at the top of the list. What /test
 // does to a new unit, minus the tests: a Pico in BOOTSEL (a blank one boots there; WebUSB, not serial, so the
 // Connect picker never lists it) gets wiped + MicroPython (picoboot.ts), the W build if it has the Pico W's
-// WiFi chip, then the wedgie firmware core and Welcome (clawdbotatg/wedgie-welcome), which it plays till its
+// WiFi chip, then the wedgie firmware core and Welcome (austintgriffith/wedgie-welcome), which it plays till its
 // app gets picked on its own page after.
 // Three kinds of board show up here:
 //  - boot: a Pico in BOOTSEL this site may use (the test-bench profile, or picked once with "a new Pico");

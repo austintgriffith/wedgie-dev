@@ -81,7 +81,7 @@ Then commit and push. Wedgies that have it keep it until they install another ap
 ## A new app
 
 1. Make the repo `clawdbotatg/wedgie-<name>`: `wedgie.json`, the files, a README (what it is, the
-   controls, the saves), MIT LICENSE. Start from `clawdbotatg/wedgie-buttons` or `clawdbotatg/wedgie-starter`.
+   controls, the saves), MIT LICENSE. Start from `austintgriffith/wedgie-buttons` or `clawdbotatg/wedgie-starter`.
 2. Follow `docs/STYLE.md` (the `ui` kit, the palette) and the memory rules in `public/code.md`.
 3. Try it in the emulator (wedgie.dev/code, Open a folder) and on a real wedgie (`wedgie.py install .`).
 4. Add it as above.

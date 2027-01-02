@@ -2,10 +2,10 @@
   "about": "Apps from GitHub repos, on wedgie.dev for everyone, signed with the firmware. Each is pinned to the commit that was reviewed. Add one: node tools/community.mjs add owner/repo, review git diff community/, node tools/sign.mjs, commit. See docs/APPS.md.",
   "repos": [
     {
-      "repo": "clawdbotatg/wedgie-safe",
-      "sha": "73fdb898de5f4ef3247ac488ed64aedc81179e72",
-      "at": "2026-12-10T22:49:19Z",
-      "approved": "2026-12-10",
+      "repo": "austintgriffith/wedgie-safe",
+      "sha": "939a87820a84e85e38f03188a60bc06a0c055ca6",
+      "at": "2027-01-02T01:27:09Z",
+      "approved": "2027-01-02",
       "v": {
         "safe": "26dfcd3b5aa2"
       },
@@ -13,6 +13,16 @@
         "safe": "77"
       },
       "past": [
+        {
+          "sha": "73fdb898de5f4ef3247ac488ed64aedc81179e72",
+          "at": "2026-12-10T22:49:19Z",
+          "v": {
+            "safe": "26dfcd3b5aa2"
+          },
+          "version": {
+            "safe": "77"
+          }
+        },
         {
           "sha": "edf7186bacdc0f10e75c8e0f5ccca30032a1db48",
           "at": "2026-11-16T15:36:12Z",
@@ -796,23 +806,39 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-buttons",
-      "sha": "3a3697cca92b0b67387ad9e6f58e510be87147d4",
-      "approved": "2026-10-03",
-      "at": "2026-10-03T19:40:07Z",
+      "repo": "austintgriffith/wedgie-buttons",
+      "sha": "66f213d59f57963784148905e97c6d095ac36ce8",
+      "at": "2027-01-02T01:41:40Z",
+      "approved": "2027-01-02",
       "v": {
         "buttons": "a7883fe8a210"
-      }
+      },
+      "past": [
+        {
+          "sha": "3a3697cca92b0b67387ad9e6f58e510be87147d4",
+          "at": "2026-10-03T19:40:07Z",
+          "v": {
+            "buttons": "a7883fe8a210"
+          }
+        }
+      ]
     },
     {
-      "repo": "clawdbotatg/wedgie-keypad",
-      "sha": "14a0eec4f745a99952c91087782259db06210a1b",
-      "approved": "2026-10-03",
-      "at": "2026-10-03T23:54:49Z",
+      "repo": "austintgriffith/wedgie-keypad",
+      "sha": "2f02084d3d6ad61fd147d0881dbb8b996f2a58cf",
+      "at": "2027-01-02T01:41:40Z",
+      "approved": "2027-01-02",
       "v": {
         "keypad": "f413db18f2a5"
       },
       "past": [
+        {
+          "sha": "14a0eec4f745a99952c91087782259db06210a1b",
+          "at": "2026-10-03T23:54:49Z",
+          "v": {
+            "keypad": "f413db18f2a5"
+          }
+        },
         {
           "sha": "9f0a17a58426f6df37fa3dae34f245ac301fd896",
           "at": "2026-10-03T22:50:42Z",
@@ -823,14 +849,21 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-frog",
-      "sha": "f9ad2ec96ace6764d82d25dcff530c5a9497345a",
-      "at": "2026-10-09T04:56:54Z",
-      "approved": "2026-10-09",
+      "repo": "austintgriffith/wedgie-frog",
+      "sha": "eec09937aec3e4e1307a85e697a1193c33b4cd6f",
+      "at": "2027-01-02T01:41:40Z",
+      "approved": "2027-01-02",
       "v": {
         "frog": "f656e9d83b1c"
       },
       "past": [
+        {
+          "sha": "f9ad2ec96ace6764d82d25dcff530c5a9497345a",
+          "at": "2026-10-09T04:56:54Z",
+          "v": {
+            "frog": "f656e9d83b1c"
+          }
+        },
         {
           "sha": "5fa187b87f447628252a6a7dc97e2d1873ae02b5",
           "at": "2026-10-03T23:57:29Z",
@@ -848,14 +881,21 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-grove",
-      "sha": "4f7748df88f8de7d4ec8ea4f12df50fa5ca5deda",
-      "at": "2026-10-04T00:38:11Z",
-      "approved": "2026-10-04",
+      "repo": "austintgriffith/wedgie-grove",
+      "sha": "5ceb61f83b1948baf3f11121d5d640f908bd53e2",
+      "at": "2027-01-02T01:41:40Z",
+      "approved": "2027-01-02",
       "v": {
         "grove": "95642aa78667"
       },
       "past": [
+        {
+          "sha": "4f7748df88f8de7d4ec8ea4f12df50fa5ca5deda",
+          "at": "2026-10-04T00:38:11Z",
+          "v": {
+            "grove": "95642aa78667"
+          }
+        },
         {
           "sha": "de6f066fa47ce3ced8fb209a823cc8af38fbca85",
           "at": "2026-10-03T23:30:44Z",
@@ -866,14 +906,21 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-bunker",
-      "sha": "d9820dc7b15bc108bee49aad08363437c94e3271",
-      "at": "2026-11-10T16:01:18Z",
-      "approved": "2026-11-10",
+      "repo": "austintgriffith/wedgie-bunker",
+      "sha": "23d9689a3436f1e15d5718771ceb07ed2fad4619",
+      "at": "2027-01-02T01:41:40Z",
+      "approved": "2027-01-02",
       "v": {
         "bunker": "9f57e751b9b5"
       },
       "past": [
+        {
+          "sha": "d9820dc7b15bc108bee49aad08363437c94e3271",
+          "at": "2026-11-10T16:01:18Z",
+          "v": {
+            "bunker": "9f57e751b9b5"
+          }
+        },
         {
           "sha": "4b4f2a8abe5b23e82c9aaa6a8a3a74ec7b01a125",
           "at": "2026-10-04T20:23:06Z",
@@ -898,41 +945,75 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-blocks",
-      "sha": "505ea0d3f43b312512a71117bd5445dbf393555b",
-      "at": "2026-10-15T02:25:56Z",
-      "approved": "2026-10-15",
+      "repo": "austintgriffith/wedgie-blocks",
+      "sha": "711fe2c1c15d634001e046bb6d8a1dd33d5480c8",
+      "at": "2027-01-02T01:41:41Z",
+      "approved": "2027-01-02",
       "v": {
         "blocks": "bae87e54c96d"
-      }
+      },
+      "past": [
+        {
+          "sha": "505ea0d3f43b312512a71117bd5445dbf393555b",
+          "at": "2026-10-15T02:25:56Z",
+          "v": {
+            "blocks": "bae87e54c96d"
+          }
+        }
+      ]
     },
     {
-      "repo": "clawdbotatg/wedgie-2048",
-      "sha": "ead3d01b4008e5c59071529c306f8a6ce0935d70",
-      "at": "2026-10-15T02:56:53Z",
-      "approved": "2026-10-15",
+      "repo": "austintgriffith/wedgie-2048",
+      "sha": "9bd9eb49da86e20df9512d5c44c82c4375abf3ad",
+      "at": "2027-01-02T01:41:41Z",
+      "approved": "2027-01-02",
       "v": {
         "g2048": "089e7cbb0c60"
-      }
+      },
+      "past": [
+        {
+          "sha": "ead3d01b4008e5c59071529c306f8a6ce0935d70",
+          "at": "2026-10-15T02:56:53Z",
+          "v": {
+            "g2048": "089e7cbb0c60"
+          }
+        }
+      ]
     },
     {
-      "repo": "clawdbotatg/wedgie-blackjack",
-      "sha": "58f48fc0f90c9368b436464899c1ea70960f2788",
-      "at": "2026-10-15T03:01:43Z",
-      "approved": "2026-10-15",
+      "repo": "austintgriffith/wedgie-blackjack",
+      "sha": "5a2fc6f5b18d4ecbeaceee3f1f06efe07d15e648",
+      "at": "2027-01-02T01:41:41Z",
+      "approved": "2027-01-02",
       "v": {
         "blackjack": "e6816fb56ac7"
-      }
+      },
+      "past": [
+        {
+          "sha": "58f48fc0f90c9368b436464899c1ea70960f2788",
+          "at": "2026-10-15T03:01:43Z",
+          "v": {
+            "blackjack": "e6816fb56ac7"
+          }
+        }
+      ]
     },
     {
-      "repo": "clawdbotatg/wedgie-secret",
-      "sha": "32c9b431264005520abed99ad8afdbc6761a9a74",
-      "at": "2026-10-19T03:07:47Z",
-      "approved": "2026-10-19",
+      "repo": "austintgriffith/wedgie-secret",
+      "sha": "36562728ac8b5e026b7991fb14a35bdfad44f72f",
+      "at": "2027-01-02T01:41:41Z",
+      "approved": "2027-01-02",
       "v": {
         "secret": "13e929e6c3ae"
       },
       "past": [
+        {
+          "sha": "32c9b431264005520abed99ad8afdbc6761a9a74",
+          "at": "2026-10-19T03:07:47Z",
+          "v": {
+            "secret": "13e929e6c3ae"
+          }
+        },
         {
           "sha": "2b80298aba26f2e4057b9491789359c20f1e6039",
           "at": "2026-10-19T02:20:58Z",
@@ -957,14 +1038,21 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-welcome",
-      "sha": "1dd33080f5b5dc5a7ce8b513e1a7db4feacec796",
-      "at": "2026-10-20T01:28:15Z",
-      "approved": "2026-10-20",
+      "repo": "austintgriffith/wedgie-welcome",
+      "sha": "d30b2156913749ed9159bd33d3fc593b7737c5ad",
+      "at": "2027-01-02T01:41:41Z",
+      "approved": "2027-01-02",
       "v": {
         "welcome": "53a397cc17dd"
       },
       "past": [
+        {
+          "sha": "1dd33080f5b5dc5a7ce8b513e1a7db4feacec796",
+          "at": "2026-10-20T01:28:15Z",
+          "v": {
+            "welcome": "53a397cc17dd"
+          }
+        },
         {
           "sha": "4745573c3d30940fc59e7c0b507b694be47de3dd",
           "at": "2026-10-18T23:05:55Z",
@@ -1038,14 +1126,21 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-ethprice",
-      "sha": "4f28fb3ac6bf4bb3f6083042ae199051b1ffe287",
-      "at": "2026-10-28T03:13:47Z",
-      "approved": "2026-10-28",
+      "repo": "austintgriffith/wedgie-ethprice",
+      "sha": "7fdf87cdca677c5ba338f2b0bf7d521e523be758",
+      "at": "2027-01-02T01:41:42Z",
+      "approved": "2027-01-02",
       "v": {
         "ethprice": "048eb0cc06e1"
       },
       "past": [
+        {
+          "sha": "4f28fb3ac6bf4bb3f6083042ae199051b1ffe287",
+          "at": "2026-10-28T03:13:47Z",
+          "v": {
+            "ethprice": "048eb0cc06e1"
+          }
+        },
         {
           "sha": "ff2052e2dbb5035b101d6455eefbb9ded0694a2a",
           "at": "2026-10-27T19:14:00Z",
@@ -1077,14 +1172,21 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-clearsign",
-      "sha": "8bf0dde7748c76c0c92e055cd7c0a803088f4dba",
-      "at": "2026-11-03T07:37:36Z",
-      "approved": "2026-11-03",
+      "repo": "austintgriffith/wedgie-clearsign",
+      "sha": "340fc62e1dc4f8739c64519fee1357aae8f2d907",
+      "at": "2027-01-02T01:41:42Z",
+      "approved": "2027-01-02",
       "v": {
         "clearsign": "327ec1757301"
       },
       "past": [
+        {
+          "sha": "8bf0dde7748c76c0c92e055cd7c0a803088f4dba",
+          "at": "2026-11-03T07:37:36Z",
+          "v": {
+            "clearsign": "327ec1757301"
+          }
+        },
         {
           "sha": "773f4c43e4bbc570b9837100e74ad23a2e635e27",
           "at": "2026-11-01T16:27:05Z",
@@ -1104,10 +1206,10 @@
       }
     },
     {
-      "repo": "clawdbotatg/wedgie-pqsafe",
-      "sha": "a469eb6a0b61a73432b942adc099a1dad057e95f",
-      "at": "2026-12-11T03:50:37Z",
-      "approved": "2026-12-11",
+      "repo": "austintgriffith/wedgie-pqsafe",
+      "sha": "071244a89773865497c08a7e503886150e5df4e2",
+      "at": "2027-01-02T01:41:42Z",
+      "approved": "2027-01-02",
       "v": {
         "pqsafe": "3bbc1836101d"
       },
@@ -1115,6 +1217,16 @@
         "pqsafe": "21"
       },
       "past": [
+        {
+          "sha": "a469eb6a0b61a73432b942adc099a1dad057e95f",
+          "at": "2026-12-11T03:50:37Z",
+          "v": {
+            "pqsafe": "3bbc1836101d"
+          },
+          "version": {
+            "pqsafe": "21"
+          }
+        },
         {
           "sha": "6a33dfe0f6a1e47afd1afe1bca3482e73c7587ec",
           "at": "2026-12-11T02:21:07Z",
@@ -1378,10 +1490,10 @@
       ]
     },
     {
-      "repo": "clawdbotatg/wedgie-slhdsasafe",
-      "sha": "e6d332cbe71307e4b74b6265fc425843bec88b01",
-      "at": "2026-12-13T03:03:01Z",
-      "approved": "2026-12-13",
+      "repo": "austintgriffith/wedgie-slhdsasafe",
+      "sha": "db77a239c429a454f9633d9d0e68841fd1d2bef0",
+      "at": "2027-01-02T01:41:42Z",
+      "approved": "2027-01-02",
       "v": {
         "slhdsasafe": "177abd4db200"
       },
@@ -1389,6 +1501,16 @@
         "slhdsasafe": "2"
       },
       "past": [
+        {
+          "sha": "e6d332cbe71307e4b74b6265fc425843bec88b01",
+          "at": "2026-12-13T03:03:01Z",
+          "v": {
+            "slhdsasafe": "177abd4db200"
+          },
+          "version": {
+            "slhdsasafe": "2"
+          }
+        },
         {
           "sha": "8fa0e7a1c7ae745669ee13d8219389c32e9568bc",
           "at": "2026-12-11T01:48:22Z",

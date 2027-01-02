@@ -1,4 +1,4 @@
-// The Safe Signer app (clawdbotatg/wedgie-safe) on a virtual RP2040 (rp2040js, the real MicroPython build
+// The Safe Signer app (austintgriffith/wedgie-safe) on a virtual RP2040 (rp2040js, the real MicroPython build
 // and its real heap: tools/rp2040/chip.mjs), the way /safe drives it: hello (its key), then safe_sign for
 // a plain send, an add owner (of itself), a removal, and a MultiSend batch as big as /safe lets through
 // (one USB line just under 6 KB, a page per action, no intro page), A pressed through every page; and one answered Y.

@@ -1,5 +1,5 @@
 // The post-quantum side of /safe (wedgie.dev/pqsafe): the same page, but the wedgie runs PQ Safe Signer
-// (clawdbotatg/wedgie-pqsafe) and its key is a leanSPHINCS key (the Ethereum Foundation's,
+// (austintgriffith/wedgie-pqsafe) and its key is a leanSPHINCS key (the Ethereum Foundation's,
 // github.com/ethereum/lean-sphincs): hashes only, a 5,646-byte signature, the scheme proven secure in Lean. On
 // chain its signatures are checked by their own verifier, byte for byte; the key's contract is our LeanKey
 // (clawdbotatg/wedgie-pq). The chip's P-256 key signs too and the Safe's owner is BothSigner.sol: it needs both,
@@ -69,7 +69,7 @@ const V13: Variant = {     // wedgie.dev/pqsafe13: version 13's keys and Safes (
   verify: async (pk, signed, sig) => (await import("../pq/lsf")).verify(E.bytes("0x" + pk), E.bytes(signed), sig),
 };
 const VSLH: Variant = {    // wedgie.dev/slhdsasafe: SLH-DSA-SHA2-128f, the NIST standard (FIPS 205). SLH-DSA Safe Signer
-  // (clawdbotatg/wedgie-slhdsasafe). The key is PQ Safe Signer 12's (the same labels), so its Safes are found here.
+  // (austintgriffith/wedgie-slhdsasafe). The key is PQ Safe Signer 12's (the same labels), so its Safes are found here.
   // Every Safe needs both keys (Austin, 12-10).
   base: "/slhdsasafe", ns: "wedgie.slhdsasafe", mem: "wedgie.slhdsasafes", app: "slhdsasafe", name: "SLH-DSA Safe Signer",
   scheme: "slh-dsa-sha2-128f", pk: /^[0-9a-f]{64}$/, sig: 17088, addr: ASLH,

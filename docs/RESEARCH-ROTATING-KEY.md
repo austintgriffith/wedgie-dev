@@ -212,6 +212,6 @@ The Safe owner is a small contract that stores one value: the hash of the next p
 
 - Nick Dodson's tweet: https://x.com/iamnickdodson/status/2107988457297514883
 - bunker-wallet: https://github.com/SilentCicero/bunker-wallet
-- wedgie-safe app: https://github.com/clawdbotatg/wedgie-safe
+- wedgie-safe app: https://github.com/austintgriffith/wedgie-safe
 - Trust M on a wedgie: `public/trustm.md`
 - Safe passkey signer: https://github.com/safe-global/safe-modules (modules/passkey)

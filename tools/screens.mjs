@@ -18,7 +18,7 @@ import { host } from "./rp2040/chip.mjs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = process.argv[2] || join(root, "public", "screens");
 mkdirSync(out, { recursive: true });
-const shelf = (dir) => join(root, "community/clawdbotatg", dir);
+const shelf = (dir) => join(root, "community/austintgriffith", dir);
 
 { // the browser's virtual wedgie
   const port = 4181;

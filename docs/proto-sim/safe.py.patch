@@ -1,4 +1,4 @@
---- wd/community/clawdbotatg/wedgie-safe/safe.py	2026-10-24 19:53:46
+--- wd/community/austintgriffith/wedgie-safe/safe.py	2026-10-24 19:53:46
 +++ safe-proto/safe.py	2026-10-25 09:20:41
 @@ -244,6 +244,7 @@
      if tx["operation"] > 1:

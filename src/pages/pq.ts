@@ -147,7 +147,7 @@ const PAGE = `
   <tr><td>Their check alone</td><td>82K gas</td></tr>
   <tr><td>A Safe sends, this key alone</td><td>318K gas</td></tr>
 </table>
-<p><b>Out since December 10.</b> ${out("https://github.com/clawdbotatg/wedgie-pqsafe", "PQ Safe Signer 14")} is on the shelf and <a href="/pqsafe">/pqsafe</a> uses it. A key and a Safe made with version 13 or before don't work with 14: empty them first.</p>
+<p><b>Out since December 10.</b> ${out("https://github.com/austintgriffith/wedgie-pqsafe", "PQ Safe Signer 14")} is on the shelf and <a href="/pqsafe">/pqsafe</a> uses it. A key and a Safe made with version 13 or before don't work with 14: empty them first.</p>
 
 <h2>The third: SPHINCS-</h2>
 <p>December 7 to 9. ${out(SPX, "SPHINCS-")}, by Nicolas Consigny, is the same kind of signature as SLH-DSA with smaller numbers and Ethereum's own hash (keccak). We use its leanSphincs-f set.</p>

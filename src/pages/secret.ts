@@ -1,4 +1,4 @@
-// /secret: chat where only a wedgie can read what it's sent. The wedgie app is clawdbotatg/wedgie-secret; the
+// /secret: chat where only a wedgie can read what it's sent. The wedgie app is austintgriffith/wedgie-secret; the
 // format is src/secret/box.ts; the mailbox is api/chat.ts (sealed text only, gone after 7 days).
 //   /secret#<key>  someone's share link: add them (or, with no wedgie of your own, write to them once)
 //   /secret        your wedgie's key and link, your chats. What you write is sealed here to their key and

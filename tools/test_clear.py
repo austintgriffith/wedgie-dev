@@ -7,7 +7,7 @@ Signer's own reader (wedgie-safe safe_7730.py) turns it into text. Each field mu
 except where a wedgie shows less on purpose (an address, not the name the test pretends a wallet knows).
     uv run -q -p 3.13 --with clearsig --with eth-account --with pycryptodome --with cryptography \\
         python3 tools/test_clear.py [registry checkout] [wedgie-safe checkout]
-(defaults: a shallow clone in $TMPDIR, and ../wedgie-safe, else community/clawdbotatg/wedgie-safe)"""
+(defaults: a shallow clone in $TMPDIR, and ../wedgie-safe, else community/austintgriffith/wedgie-safe)"""
 import glob, json, os, re, subprocess, sys, tempfile, time, types, collections
 
 here = os.path.dirname(os.path.abspath(__file__))
@@ -19,7 +19,7 @@ reg = sys.argv[1] if len(sys.argv) > 1 else os.path.join(tempfile.gettempdir(), 
 if not os.path.isdir(reg):
     subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/ethereum/clear-signing-erc7730-registry.git", reg], check=True)
 app = sys.argv[2] if len(sys.argv) > 2 else next(p for p in (os.path.join(root, "..", "wedgie-safe"),
-                                                             os.path.join(root, "community", "clawdbotatg", "wedgie-safe")) if os.path.isdir(p))
+                                                             os.path.join(root, "community", "austintgriffith", "wedgie-safe")) if os.path.isdir(p))
 bad = 0
 
 

@@ -51,7 +51,7 @@ ln -s <path to clear-descriptors checkout>                  ../clear-descriptors
 ```
 
 1. **The registry, at the commit the shelf's data was made from.**
-   `grep Registry community/clawdbotatg/wedgie-safe/safe_roots.py` names it.
+   `grep Registry community/austintgriffith/wedgie-safe/safe_roots.py` names it.
    ```
    git clone https://github.com/ethereum/clear-signing-erc7730-registry /tmp/reg && git -C /tmp/reg checkout <commit>
    ```

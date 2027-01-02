@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Safe Signer's key (the shelf's community/clawdbotatg/wedgie-safe/safe_key.py) against a fake Trust M and a
+"""Safe Signer's key (the shelf's community/austintgriffith/wedgie-safe/safe_key.py) against a fake Trust M and a
 fake ATECC608 that keep the rules real ones showed (2026-10-15). Trust M: a key slot never reads out, a genkey
 replaces an unlocked key, and once an object's lifecycle is 0x07 every write, genkey and metadata change is
 refused. ATECC608: no key until the config is locked, the slot lock needs the data zone locked, and a locked
@@ -13,7 +13,7 @@ from cryptography.hazmat.primitives.asymmetric.utils import Prehashed, decode_ds
 from cryptography.exceptions import InvalidSignature
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-app = sys.argv[1] if len(sys.argv) > 1 else os.path.join(root, "community/clawdbotatg/wedgie-safe")
+app = sys.argv[1] if len(sys.argv) > 1 else os.path.join(root, "community/austintgriffith/wedgie-safe")
 bad = 0
 
 

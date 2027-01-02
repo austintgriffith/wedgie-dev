@@ -494,9 +494,9 @@ Not covered: apps and MicroPython itself.
 3. Tell me in plain words: safe to update, or not, and why.
 
 4. Then ask me: "Want me to check Safe Signer too?" If yes, do the same review on it:
-   - Source: https://github.com/clawdbotatg/wedgie-safe (all safe_*.py and safe.py), at the commit pinned for clawdbotatg/wedgie-safe in community.json in ${gh}.
+   - Source: https://github.com/austintgriffith/wedgie-safe (all safe_*.py and safe.py), at the commit pinned for austintgriffith/wedgie-safe in community.json in ${gh}.
    - What goes on the device: the "Safe Signer" @app line in ${site}/fw/apps.txt lists each file's sha256; fetch them from ${site}/fw/<name> and check. release.txt signs apps.txt by its hash (@apps).
-   Other apps work the same way: each is a clawdbotatg/wedgie-<name> repo, pinned in community.json.`;
+   Other apps work the same way: each is an austintgriffith/wedgie-<name> repo, pinned in community.json.`;
   }
 
   // ---- software: the one app it runs ------------------------------------------------------------------

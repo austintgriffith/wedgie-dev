@@ -1,6 +1,6 @@
 // node tools/safelive.mjs: /safe's whole flow on a LIVE chain (Base Sepolia by default) against Safe's real
 // services (Queue Service for what waits, Transaction Service for the Safe), through src/safe/eth.ts. A P-256 key here plays the wedgie (it signs exactly what
-// clawdbotatg/wedgie-safe's safe.py signs); a funded key plays the browser wallet, through cast.
+// austintgriffith/wedgie-safe's safe.py signs); a funded key plays the browser wallet, through cast.
 //   1. a new Safe: the wedgie + the wallet, 2 of 2 (one transaction: signer contract + Safe)
 //   2. the wallet proposes "add owner" to Safe's API (EIP-712, as the page's Add box does)
 //   3. the wedgie confirms it there (a contract signature: Safe's API checks it on chain)

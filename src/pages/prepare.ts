@@ -9,7 +9,7 @@
 //     it isn't the person's key, so this needs no press. Only that once: Welcome uses the chip too, and a
 //     chip request over USB resets it, so one of Welcome's reads caught in it hung 10 s (2026-10-18);
 //  4. the rest on its own screen: Welcome's second slide checks the chip's wires, its random, its key slots
-//     (empty and unlocked), no saves, and every button as it's pressed (clawdbotatg/wedgie-welcome checks()).
+//     (empty and unlocked), no saves, and every button as it's pressed (austintgriffith/wedgie-welcome checks()).
 //     The page can't read those without full control, so the person looks at its screen.
 // 1 or 2 off: one checked install (the green button on its screen), it restarts, and all of it is checked again.
 import * as W from "../serial/wedgies";

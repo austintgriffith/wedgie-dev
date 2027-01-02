@@ -1,4 +1,4 @@
-// Secrets (clawdbotatg/wedgie-secret) on a virtual RP2040 (rp2040js, the real MicroPython build and its
+// Secrets (austintgriffith/wedgie-secret) on a virtual RP2040 (rp2040js, the real MicroPython build and its
 // real heap: tools/rp2040/chip.mjs), the way /secret drives it.
 //  1. The app running, its key saved: hello carries it; garbage is refused; a 1500-byte message (the most
 //     /secret seals) asks, Y says no, A reaches the chip step (the virtual chip has no secure chip, so the

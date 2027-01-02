@@ -1,4 +1,4 @@
-// PQ Safe Signer (clawdbotatg/wedgie-pqsafe) on a virtual RP2040 (rp2040js, the real MicroPython build:
+// PQ Safe Signer (austintgriffith/wedgie-pqsafe) on a virtual RP2040 (rp2040js, the real MicroPython build:
 // tools/rp2040/chip.mjs), sent what a hacked page would send. It warns, it never refuses, so the test is:
 //  - every warning is on the screen, none under the buttons (each page is read off the LCD's wire);
 //  - a plain ETH send takes one press; so does a call its descriptor reads with nothing red (a USDC send, with
@@ -14,7 +14,7 @@
 // (a Safe whose owner needs the chip's P-256 key too): --only-both runs just that.
 //   node tools/pqchip.mjs [--app <wedgie-pqsafe checkout>] [--shots <dir>]      (default: the shelf's copy)
 // Needs uv (the flash image: littlefs-python), cc, and ../wedgie-pq (mp/lsp/lsp.c; or WEDGIE_PQ=<a checkout>).
-//   node tools/pqchip.mjs --slh --app <wedgie-slhdsasafe checkout>: SLH-DSA Safe Signer (clawdbotatg/wedgie-slhdsasafe),
+//   node tools/pqchip.mjs --slh --app <wedgie-slhdsasafe checkout>: SLH-DSA Safe Signer (austintgriffith/wedgie-slhdsasafe),
 //     the same run. Its signature is wedgie-pq's mp/slh/slh.c's, byte for byte, and checks in src/pq/slh.ts. No
 //     count and no saved tree; in their place: a saved key that isn't the seed's, a signature damaged before its
 //     last check (no byte leaves), a new key saved only after its test signature, the key started on the wedgie.

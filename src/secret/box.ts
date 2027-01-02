@@ -1,6 +1,6 @@
 // Secret messages to a wedgie, sealed in the browser (WebCrypto, no library): anyone with a wedgie's public
 // key makes one, and only that wedgie's chip can open it. The format, and the wedgie's side, is
-// secret_box.py in clawdbotatg/wedgie-secret:
+// secret_box.py in austintgriffith/wedgie-secret:
 //   E = a new P-256 key for this message, z = ECDH(E, P)
 //   k = HKDF-SHA256(z, no salt, "wedgie1" + E + P, 64): AES key, HMAC key
 //   "wedgie1." + base64url(E + iv + AES-256-CBC(text) + HMAC-SHA256(iv + ct))

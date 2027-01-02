@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # The clear-signing data wedgie.dev serves, made from the public ERC-7730 registry (and token lists), for the Safe
-# Signer app (clawdbotatg/wedgie-safe safe_7730.py). Runs on the computer, never on a wedgie.
+# Signer app (austintgriffith/wedgie-safe safe_7730.py). Runs on the computer, never on a wedgie.
 #
 # Every descriptor (transaction-info) and token (token-information) is a wire-format structure signed with
 # algorithm 4: no signature, a Merkle proof to a root built into the app (spec v 29.09.26-1, as PQ1). The app
